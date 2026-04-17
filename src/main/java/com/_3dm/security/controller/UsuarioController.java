@@ -1,11 +1,11 @@
 package com._3dm.security.controller;
 
-import com._3dm.security.DTO.Request.UsuarioRequestDTO;
+import com._3dm.security.DTO.UsuarioRequestDTO;
 import com._3dm.security.Service.UsuarioSevice;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-@RequestMapping("users")
+
 @RestController
 public class UsuarioController {
 
@@ -16,8 +16,15 @@ public class UsuarioController {
     }
 
 
-    @PostMapping
+    @PostMapping("/users")
     public ResponseEntity<?> criarUsuario(@RequestBody UsuarioRequestDTO dto){
         return ResponseEntity.ok(usuarioSevice.criarUsuario(dto));
+    }
+
+
+
+    @GetMapping("/admin")
+    public String admin     (){
+        return"Acesso ADMIN";
     }
 }

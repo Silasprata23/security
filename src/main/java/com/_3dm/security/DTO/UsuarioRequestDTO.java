@@ -1,4 +1,4 @@
-package com._3dm.security.DTO.Request;
+package com._3dm.security.DTO;
 
 import lombok.Data;
 

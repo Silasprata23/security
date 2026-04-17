@@ -1,6 +1,6 @@
 package com._3dm.security.Service;
 
-import com._3dm.security.DTO.Request.UsuarioRequestDTO;
+import com._3dm.security.DTO.UsuarioRequestDTO;
 import com._3dm.security.entities.Usuario;
 import com._3dm.security.enums.Role;
 import com._3dm.security.repositories.UsuarioRepository;
