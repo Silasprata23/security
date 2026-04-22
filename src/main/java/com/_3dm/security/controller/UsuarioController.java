@@ -23,8 +23,13 @@ public class UsuarioController {
 
 
 
-    @GetMapping("/admin")
+    @GetMapping("admin")
     public String admin     (){
+        return"Acesso ADMIN";
+    }
+
+    @GetMapping
+    public String eadmin     (){
         return"Acesso ADMIN";
     }
 }
